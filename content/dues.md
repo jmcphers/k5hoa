@@ -27,6 +27,8 @@ The HOA does not offer refunds; all transactions are final.
 
 Fill out the form below to pay your dues online with PayPal. A convenience fee of 3.5% has been included in the online rate. If you need to pay a different amount (for instance, if you owe late fees or finance charges, or wish to make a partial payment), you will need to pay by check.
 
+> Do not use this form to pay your 2027 HOA dues. The form for 2027 dues will be posted here soon.
+
 <form action="https://www.paypal.com/cgi-bin/webscr" method="post" onSubmit="return checkForm();" target="_top">
 
 <input type="hidden" name="cmd" value="_s-xclick">
