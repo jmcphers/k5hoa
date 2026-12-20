@@ -19,7 +19,7 @@ function checkForm() {
 }
 </script>
 
-The Kingsgate Five HOA dues for 2026 are $583 per year. Payment is due in full by March 31, 2026. You may choose to pay either online or via a mailed check. If you're unsure about the status of your account, [contact the HOA treasurer]({{< relref "contact.md" >}}).
+The Kingsgate Five HOA dues for 2027 are $607 per year. Payment is due in full by March 31, 2027. You may choose to pay either online or via a mailed check. If you're unsure about the status of your account, [contact the HOA treasurer]({{< relref "contact.md" >}}).
 
 The HOA does not offer refunds; all transactions are final.
 
@@ -27,18 +27,16 @@ The HOA does not offer refunds; all transactions are final.
 
 Fill out the form below to pay your dues online with PayPal. A convenience fee of 3.5% has been included in the online rate. If you need to pay a different amount (for instance, if you owe late fees or finance charges, or wish to make a partial payment), you will need to pay by check.
 
-> Do not use this form to pay your 2027 HOA dues. The form for 2027 dues will be posted here soon.
-
 <form action="https://www.paypal.com/cgi-bin/webscr" method="post" onSubmit="return checkForm();" target="_top">
 
 <input type="hidden" name="cmd" value="_s-xclick">
-<input type="hidden" name="hosted_button_id" value="ML26JSY439HQJ">
-<input type="hidden" name="on0" value="2026 HOA Dues">
+<input type="hidden" name="hosted_button_id" value="WYGNA2JSPGSPL">
+<input type="hidden" name="on0" value="2027 HOA Dues">
 
-<strong>2026 HOA Dues</strong><br>
+<strong>2027 HOA Dues</strong><br>
 
 <select name="os0">
-  <option value="Annual">Annual $603.41 USD</option>
+  <option value="Annual">Annual $628.67 USD</option>
   <option value="Late Fee">Late Fee $40.00 USD</option>
 </select> 
 <br />
